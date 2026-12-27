@@ -364,9 +364,8 @@ console.log(doc);
 
 ## System Design
 
-- [`Open`](https://raw.githubusercontent.com/NVJ9SINGHNAVJOT/media-docker/ca232547406e93d7533c938057ffe1f7ae702847/Media-Docker-System-Design.svg)
-
-  ![Media-Docker-System-Design](https://raw.githubusercontent.com/NVJ9SINGHNAVJOT/media-docker/ca232547406e93d7533c938057ffe1f7ae702847/Media-Docker-System-Design.svg)
+See [docs/diagram.md](./docs/diagram.md) for the full system diagram, and
+[docs/systemdesign.md](./docs/systemdesign.md) for the reasoning behind the design.
 
 ## Important
 
